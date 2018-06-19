@@ -21,7 +21,9 @@ Der ftExtender muss über die Bundsteckhülse mit +9V= versorgt werden. Da alle 
 **Steckerbelegungungen**
 
 *6 poliger Stecker: 1 - GND, 5 - SDA5V, 6 - SCL 5V
+
 *10 poliger Stecker: 1 - GND, 5 - SDA3V3, 6 - SCL 5V
+
 *14 poliger Stecker: 1 - GND, 5 - SDA3V3, 6 - SCL 3,3V, 7 - 3,3V, 8 - 5V, 9 - GND, 13 - SDA5V, 14 SCL 5V
 
 
