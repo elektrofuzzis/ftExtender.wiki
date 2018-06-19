@@ -11,9 +11,11 @@ Der EXT-Anschluss des fischertechnik TX-Controller wird am 6-poligen Stecker ang
 An einem ftExtender kann jeweils nur ein TX angeschlossen werden, da der Controller mit der ft Firmware immer im Mastermode arbeitet.
 
 **ftDuino**
+
 Der ftDuino kann entweder am 6poligen Stecker angeschlossen werden. Bis zu drei weitere ftDuinos können an den 14-poligen Steckern angeschlossen werden. Mit der ftDuino-TXT-Software (https://github.com/elektrofuzzis/ftDuinoTX-T-) kann der ftDuino in RoboPro als Extension Board eingesetzt werden.
 
-*Spannungsversorgung*
+**Spannungsversorgung**
+
 Der ftExtender muss über die Bundsteckhülse mit +9V= versorgt werden. Da alle Wannenstecker auch GND-Pins haben, wird die GND-Verbindung über die Flachbandkabel zum Controller hergestellt. Die externe 9V-Versorgung wird intern in 5V und 3,3V umgewandlet. Die beiden LEDs auf dem Board zeigen die Funktion der beiden Betriebsspannungen an.
 
 **Steckerbelegungungen**
