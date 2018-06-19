@@ -2,8 +2,8 @@ Mit dem ftExtender lassen sich alle möglichen Devicetypen am I²C-Bus der fisch
 
 Dieses Wiki beschreibt die Benutzung und den Nachbau des ftExtenders.
 
-Bedienungsanleitung
+[Bedienungsanleitung](https://github.com/elektrofuzzis/ftExtender/wiki/Bedienungsanleitung)
 
-Nachbau
+[Nachbau](https://github.com/elektrofuzzis/ftExtender/wiki/Nachbau)
 
-Technische Daten
+[Technische Daten](https://github.com/elektrofuzzis/ftExtender/wiki/Technische-Daten)
