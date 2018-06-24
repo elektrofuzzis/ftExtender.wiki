@@ -2,12 +2,18 @@ Mit dem ftExtender lassen sich alle möglichen Devicetypen am I²C-Bus der fisch
 
 Dieses Wiki beschreibt die Benutzung und den Nachbau des ftExtenders.
 
-[Wiki Bedienungsanleitung](https://github.com/elektrofuzzis/ftExtender/wiki/Bedienungsanleitung)
+[1. Übersicht über die Anschlüsse](https://github.com/elektrofuzzis/ftExtender/wiki/Anschl%C3%BCsse)
 
-[Bedienungsanleitung als PDF](https://github.com/elektrofuzzis/ftExtender/blob/master/Handbuch_ft-Extender.pdf)
+[2. Anwendungsbeispiele] (https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele)
+* [TX- und TXT Controller](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele#tx--und-txt-controller)
+* [ftDuino Grundschaltung](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele#ftduino-grundschaltung)
+* [ftDuino als Erweiterungsboard am TX(T)](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele#ftduino-als-erweiterungsboard-am-txt)
 
-[Übersicht über die Anschlüsse](https://github.com/elektrofuzzis/ftExtender/wiki/Anschl%C3%BCsse)
+[3. Nachbau](https://github.com/elektrofuzzis/ftExtender/wiki/Nachbau)
 
-[Nachbau](https://github.com/elektrofuzzis/ftExtender/wiki/Nachbau)
+[4. Technische Daten](https://github.com/elektrofuzzis/ftExtender/wiki/Technische-Daten)
 
-[Technische Daten](https://github.com/elektrofuzzis/ftExtender/wiki/Technische-Daten)
+[5. komplette  Bedienungsanleitung als PDF](https://github.com/elektrofuzzis/ftExtender/blob/master/Handbuch_ft-Extender.pdf)
+
+
+
