@@ -15,3 +15,5 @@ Die Belegung für ein Display mit 5Vsieht wie folgt aus:
 Ein Fertiggerät (ft-OLED) aus Display und 3D-gedrucktem Gehäuse kann über ft-extender@gundermann.org bezogen werden. Wahlweise mit 6pol oder 14pol Pfostenbuchse.
 
 ![Schaltplan für den Anschluss am 14-poligen Stecker mit 5V](https://github.com/elektrofuzzis/ftExtender/wiki/img/oled_display_gehaeuse.png)
+
+[<<< zurück zu TX/TXT und ftDuino](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele---TX,-TXT-und-ftDuino)
