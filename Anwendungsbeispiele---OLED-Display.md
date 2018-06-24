@@ -10,8 +10,8 @@ Um das Kabel leichter crimpen zu können kann auch ein 14-poliges Flachbandkabel
 
 Die Belegung für ein Display mit 5Vsieht wie folgt aus:
 
-![Schaltplan für den Anschluss am 14-poligen Stecker mit 5V](https://github.com/elektrofuzzis/ftExtender/wiki/img/oled_display_14pol_5V.png)
+![Schaltplan für den Anschluss am 14-poligen Stecker mit 5V](https://github.com/elektrofuzzis/ftExtender/wiki/img/oled_display_14pol_5v.png)
 
 Ein Fertiggerät (ft-OLED) aus Display und 3D-gedrucktem Gehäuse kann über ft-extender@gundermann.org bezogen werden. Wahlweise mit 6pol oder 14pol Pfostenbuchse.
 
-![Schaltplan für den Anschluss am 14-poligen Stecker mit 5V](https://github.com/elektrofuzzis/ftExtender/wiki/img/oled_display_gehauese.png)
+![Schaltplan für den Anschluss am 14-poligen Stecker mit 5V](https://github.com/elektrofuzzis/ftExtender/wiki/img/oled_display_gehaeuse.png)
