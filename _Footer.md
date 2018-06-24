@@ -1,1 +1,0 @@
-[<<< zurück zu TX/TXT und ftDuino](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele---TX,-TXT-und-ftDuino)
