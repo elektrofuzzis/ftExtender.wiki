@@ -4,10 +4,12 @@ Dieses Wiki beschreibt die Benutzung und den Nachbau des ftExtenders.
 
 [1. Übersicht über die Anschlüsse](https://github.com/elektrofuzzis/ftExtender/wiki/Anschl%C3%BCsse)
 
-[2. Anwendungsbeispiele](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele)
-* [TX- und TXT Controller](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele#tx--und-txt-controller)
-* [ftDuino Grundschaltung](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele#ftduino-grundschaltung)
-* [ftDuino als Erweiterungsboard am TX(T)](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele#ftduino-als-erweiterungsboard-am-txt)
+[2. Anwendungsbeispiele](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-TX,-TXT-und-ftDuino)
+* [TX- und TXT Controller](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-TX,-TXT-und-ftDuino#tx--und-txt-controller)
+* [ftDuino Grundschaltung](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-TX,-TXT-und-ftDuino#ftduino-grundschaltung)
+* [ftDuino als Erweiterungsboard am TX(T)](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-TX,-TXT-und-ftDuino#ftduino-als-erweiterungsboard-am-txt)
+* [OLED-Display](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-OLED-Display)
+* [8x8 bicolor LED Matrix](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-8x8-bicolor-LED-Matrix)
 
 [3. Nachbau](https://github.com/elektrofuzzis/ftExtender/wiki/Nachbau)
 

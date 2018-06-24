@@ -32,6 +32,8 @@ Anschlüsse einer 14-poligen Buchse gecrimpt. Das
 zweite Ende des Flachbandkabels erhält eine 6-polige
 Buchse.
 
-![Anschluss des ftDuino am 14-poligen Stecker](https://github.com/elektrofuzzis/ftExtender/wiki/img/ftDuino_14pol.png)
+<img src="https://github.com/elektrofuzzis/ftExtender/wiki/img/ftDuino_14pol.png" alt="Anschluss des ftDuino am 14-poligen Stecker" width="200">
+
+Der RoboPro Treiber [ftDuinoTX-T-](https://github.com/elektrofuzzis/ftDuinoTX-T-) steht bei github zum Download bereit.
 
 [>>> weiter zum OLED-Display](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-OLED-Display)
