@@ -16,4 +16,4 @@ Ein Fertiggerät (ft-OLED) aus Display und 3D-gedrucktem Gehäuse kann über ft-
 
 ![Schaltplan für den Anschluss am 14-poligen Stecker mit 5V](https://github.com/elektrofuzzis/ftExtender/wiki/img/oled_display_gehaeuse.png)
 
-[<<< zurück zu TX/TXT und ftDuino](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-TX,-TXT-und-ftDuino) [>>> weiter zu 8x8 bicolor Matrix](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-8x8-bicolor-LED-Matrix)
+[<<< zurück zu TX/TXT und ftDuino](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-TX,-TXT-und-ftDuino) `<p align="right">`[>>> weiter zu 8x8 bicolor Matrix](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-8x8-bicolor-LED-Matrix)
