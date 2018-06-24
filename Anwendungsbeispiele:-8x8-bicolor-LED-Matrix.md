@@ -15,3 +15,5 @@ Links:
 
 
 [<<< zurück zu OLED-Display](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-OLED-Display)
+
+[>>> weiter zu Sparkfun 7-Segmentanzeige](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-Sparkfun-7-Segmentanzeige)
