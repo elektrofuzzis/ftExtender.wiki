@@ -1,1 +1,1 @@
-![](https://github.com/elektrofuzzis/ftExtender/wiki/anschluesse.PNG)
+![](https://github.com/elektrofuzzis/ftExtender/wiki/img/anschluesse.png)
