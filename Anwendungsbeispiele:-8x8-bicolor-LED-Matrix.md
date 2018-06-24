@@ -6,4 +6,8 @@ Da eine Versorgungsspannung benötigt wird, erfolgt der Anschluss am 14-poligen 
 
 ![Schaltplan für den Anschluss der Matrix am 14-poligen Stecker](https://github.com/elektrofuzzis/ftExtender/wiki/img/8x8bicolor_14pol.png)
 
-Adafruit hat neben der beschriebenen 8x8-BiColor Matrix auch noch einfarbige Matrizen, Bargraphs und 7-Segmentanzeigen im Programm. Das elektrische Anschlussschema und der verwendete I²C-Bus-Steuerbaustein ist für alle Typen gleich. Der ROBOPro-Treiber funktioniert mit allen 8x8-Matrizen. Bei den anderen Typen funktioniert die Ansteuerung des I²C-Bus-Steuerbausteins und das Ein- und Ausschalten einzelner LEDs. Eine ausführliche Beschreibung der LED-Matrix- und 7-Segmentanzeigen von Adafruit finden Sie im Link Kapitel.
+Adafruit hat neben der beschriebenen 8x8-BiColor Matrix auch noch einfarbige Matrizen, Bargraphs und 7-Segmentanzeigen im Programm. Das elektrische Anschlussschema und der verwendete I²C-Bus-Steuerbaustein ist für alle Typen gleich. Der ROBOPro-Treiber funktioniert mit allen 8x8-Matrizen. Bei den anderen Typen funktioniert die Ansteuerung des I²C-Bus-Steuerbausteins und das Ein- und Ausschalten einzelner LEDs.
+
+Links:
+* [RoboPro-Treiber für die 8x8 bicolor Matrix](https://github.com/elektrofuzzis/ftpiLED)
+* [Eine ausführliche Beschreibung der LED-Matrix- und 7-Segmentanzeigen von Adafruit](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-led-backpack.pdf)
