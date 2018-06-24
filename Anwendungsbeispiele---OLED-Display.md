@@ -4,7 +4,7 @@ Es gibt von verschiedenen Herstellern aus der Arduino-Szene fertige OLED-Display
 Alle Implementierungen haben einen 4poligen Stecker mit GND, VCC/VDD, SDA und SCL. Sie funktionieren in der Regel sowohl mit 3,3V als auch mit 5V. Wer sich nicht sicher ist, startet erst einmal mit 3,3V.
 Achtung, die Steckerbelegung des OLED Displays kann je nach Hersteller abweichend sein!
 
-![Schaltplan für den Anschluss am 14-poligen Stecker mit 3,3V](https://github.com/elektrofuzzis/ftExtender/wiki/img/oled_display_14pol_3V.png)
+![Schaltplan für den Anschluss am 14-poligen Stecker mit 3,3V](https://github.com/elektrofuzzis/ftExtender/wiki/img/oled_display_14pol_3v.png)
 
 Um das Kabel leichter crimpen zu können kann auch ein 14-poliges Flachbandkabel AWG28 verwendet werden. Nicht benötigte Kabel können dann später gekappt werden. Dies vereinfacht das crimpen des Kabels. Das gecrimpte Kabel sollte auf jeden Fall danach noch einmal geprüft werden.
 
