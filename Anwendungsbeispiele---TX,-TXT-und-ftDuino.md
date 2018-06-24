@@ -31,4 +31,7 @@ Dazu wird ein 6-poliges Flachbandkabel auf die letzten 6
 Anschlüsse einer 14-poligen Buchse gecrimpt. Das
 zweite Ende des Flachbandkabels erhält eine 6-polige
 Buchse.
+
 ![Anschluss des ftDuino am 14-poligen Stecker](https://github.com/elektrofuzzis/ftExtender/wiki/img/ftDuino_14pol.png)
+
+[>>> weiter zum OLED-Display](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-OLED-Display)
