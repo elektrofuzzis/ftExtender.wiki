@@ -10,6 +10,7 @@ Dieses Wiki beschreibt die Benutzung und den Nachbau des ftExtenders.
 * [ftDuino als Erweiterungsboard am TX(T)](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-TX,-TXT-und-ftDuino#ftduino-als-erweiterungsboard-am-txt)
 * [OLED-Display](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-OLED-Display)
 * [8x8 bicolor LED Matrix](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-8x8-bicolor-LED-Matrix)
+* [7-Segmentanzeige von Sparkfun](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-Sparkfun-7-Segmentanzeige)
 
 [3. Nachbau](https://github.com/elektrofuzzis/ftExtender/wiki/Nachbau)
 
