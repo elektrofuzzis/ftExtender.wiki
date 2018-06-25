@@ -14,13 +14,10 @@ Links:
 * [Eine ausführliche Beschreibung der LED-Matrix- und 7-Segmentanzeigen von Adafruit](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-led-backpack.pdf)
 
 
-[<<< zurück zu OLED-Display](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-OLED-Display)
-
-[>>> weiter zu Sparkfun 7-Segmentanzeige](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-Sparkfun-7-Segmentanzeige)
-
-<table noborder>
+<table>
 <tr>
 <td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-OLED-Display"><<< zurück zu OLED-Display</a></td>
+<td>Anwendungsbeispiele: 8x8 bicolor LED Matrix</td>
 <td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-Sparkfun-7-Segmentanzeige">>>> weiter zu Sparkfun 7-Segmentanzeige</a></td>
 </tr>
 </table>
