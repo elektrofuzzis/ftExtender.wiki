@@ -12,7 +12,6 @@ Links:
 <tr>
 <td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-8x8-bicolor-LED-Matrix"><<< zurück zu 8x8 bicolor LED Matrix</a></td>
 <td>Anwendungsbeispiele: Sparkfun 7 Segmentanzeige</td>
-<td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-VL53L0X-LIDAR-Distanzsensor
-">>>> weiter zu VL53L0X-LIDAR-Distanzsensor</a></td>
+<td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-VL53L0X-LIDAR-Distanzsensor">>>> weiter zu VL53L0X-LIDAR-Distanzsensor</a></td>
 </tr>
 </table>
