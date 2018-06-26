@@ -38,7 +38,7 @@ Der RoboPro Treiber [ftDuinoTX-T-](https://github.com/elektrofuzzis/ftDuinoTX-T-
 
 <table>
 <tr>
-<td>>>> weiter zum OLED-Display</td>
+<td>Dabei werden die ersten 6 Pins von 14-poligen Stecker mit den ersten 6 Pins des 10-poligen Steckers verbunden. Die Pins 7-10 des 10-poligen Steckers dürfen nicht verbunden werden!</td>
 <td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-OLED-Display">>>> weiter zum OLED-Display</a></td>
 </tr>
 </table>
