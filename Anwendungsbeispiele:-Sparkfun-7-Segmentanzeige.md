@@ -8,4 +8,10 @@ Links:
 * [Der Baustein und seine Ansteuerung ist in der ft:pedia 4/2016 ab Seite 84 im Detail von Dirk Fox beschrieben.](https://ftcommunity.de/ftpedia_ausgaben/ftpedia-2016-4.pdf#page=84) 
 * [RoboPro Treiber](https://www.ftcommunity.de/data/downloads/robopro/leds7sdtreiberv1.0.zip)
 
-[<<<zurück zu 8x8 bicolor Matrix](https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-8x8-bicolor-LED-Matrix)
+<table>
+<tr>
+<td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-8x8-bicolor-LED-Matrix"><<< zurück zu 8x8 bicolor LED Matrix</a></td>
+<td>Anwendungsbeispiele: Sparkfun 7 Segmentanzeige</td>
+<td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-VL53L0X-LIDAR-Distanzsensor">>>> weiter zu VL53L0X-LIDAR-Distanzsensor</a></td>
+</tr>
+</table>
