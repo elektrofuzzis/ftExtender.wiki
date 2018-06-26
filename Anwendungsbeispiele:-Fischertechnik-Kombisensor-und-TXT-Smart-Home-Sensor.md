@@ -5,7 +5,7 @@ Diese Sensoren kommen mit dem für den TXT gebräuchlichen  10 poligen Kabel. We
 ## TXT
 
 * Der Sensor wird über ein 10-poliges Kabel angeschlossen, der ftExtender über ein zweites 10-poliges Kabel.
-* Der Sensor wird am 14-poligen Stecker angeschlossen
+* Der Sensor wird am 14-poligen Stecker angeschlossen. Dabei werden die ersten 6 Pins von 14-poligen Stecker mit den ersten 6 Pins des 10-poligen Steckers verbunden. Die Pins 7-10 des 10-poligen Steckers dürfen nicht verbunden werden!
 
 <p align="center"><img src="https://github.com/elektrofuzzis/ftExtender/wiki/img/kombisensor_14pol.png" alt="Schaltplan für fischertechnik Kombisensor oder TXT Smart Home Sensor am 14 poligen Stecker" width="200"></p>
 
@@ -14,7 +14,7 @@ Diese Sensoren kommen mit dem für den TXT gebräuchlichen  10 poligen Kabel. We
 TX bzw. ftDuino werden über ein 6-poliges Kabel am ftExtender angeschlossen.
 
 * Der Sensor wird über ein 10-poliges Kabel am ftExtender angeschlossen. 
-* Der Sensor wird am 14-poligen Stecker angeschlossen.
+* Der Sensor wird am 14-poligen Stecker angeschlossen. Dabei werden die ersten 6 Pins von 14-poligen Stecker mit den ersten 6 Pins des 10-poligen Steckers verbunden. Die Pins 7-10 des 10-poligen Steckers dürfen nicht verbunden werden!
 
 <p align="center"><img src="https://github.com/elektrofuzzis/ftExtender/wiki/img/kombisensor_14pol.png" alt="Schaltplan für fischertechnik Kombisensor oder TXT Smart Home Sensor am 14 poligen Stecker" width="200"></p>
 
