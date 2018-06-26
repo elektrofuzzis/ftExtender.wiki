@@ -8,6 +8,6 @@ Der TCS34725 ist ein hochwertiger Farbsensor und ermöglicht, im Gegensatz zu de
 <tr>
 <td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-VL53L0X-LIDAR-Distanzsensor"><<< zurück zu VL53L0X-LIDAR-Distanzsensor</a></td>
 <td>Anwendungsbeispiele: TCS34725 RGB Sensor</td>
-<td><a href="">>>> weiter zu </a></td>
+<td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-Fischertechnik-Kombisensor-und-TXT-Smart-Home-Sensor">>>> weiter zu fischertechnik Kombisensor und TXT Smart Home Sensor</a></td>
 </tr>
 </table>
