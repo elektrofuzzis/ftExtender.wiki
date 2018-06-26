@@ -1,0 +1,19 @@
+<p align="center"><img src="https://github.com/elektrofuzzis/ftExtender/wiki/img/kombisensor.png" alt="fischertechnik Kombisensor oder TXT Smart Home Sensor"></p>
+
+Diese Sensoren kommen mit dem für den TXT gebräuchlichen  10 poligen Kabel. Weiterhin verfügen diese Sensoren über 2 Wannenstecker. Das I²C-Bussignal ist über die beiden Stecker 1:1 geschleift, so dass es für den Anschluss mehrere Möglichkeiten gibt:
+
+1. TXT
+
+* Der Sensor wird über ein 10-poliges Kabel angeschlossen, der ftExtender über ein zweites 10-poliges Kabel (obiges Bild)
+* Der Sensor wird am 14-poligen Stecker angeschlossen
+
+2. TX und ftDuino
+
+TX bzw. ftDuino werden über ein 6-poliges Kabel am ftExtender angeschlossen.
+
+* Der Sensor wird über ein 10-poliges Kabel am ftExtender angeschlossen. 
+* Der Sensor wird am 14-poligen Stecker angeschlossen.
+
+<p align="center"><img src="https://github.com/elektrofuzzis/ftExtender/wiki/img/kombisensor_14pol.png" alt="Schaltplan für fischertechnik Kombisensor oder TXT Smart Home Sensor am 14 poligen Stecker"></p>
+
+
