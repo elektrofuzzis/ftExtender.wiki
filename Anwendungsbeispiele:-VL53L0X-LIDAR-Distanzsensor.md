@@ -12,6 +12,6 @@ Ein Fertiggerät (ft-LIDAR) aus Sensor und 3D-gedrucktem Gehäuse kann über ft-
 <tr>
 <td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-Sparkfun-7-Segmentanzeige"><<< zurück zu Sparkfun 7-Segmentanzeige</a></td>
 <td>Anwendungsbeispiele: VL53L0X LIDAR-Distanzsensor</td>
-<td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-VL53L0X-LIDAR-Distanzsensor">>>> weiter zu VL53L0X LIDAR-Distanzsensor</a></td>
+<td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-TCS34725-RGB-Sensor">>>> weiter zu TCS34725-RGB-Sensor</a></td>
 </tr>
 </table>
