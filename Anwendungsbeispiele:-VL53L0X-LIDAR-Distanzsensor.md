@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/elektrofuzzis/ftExtender/wiki/img/VL53L0X.png" width="400" alt="VL53L0X LIDAR-Distanzsensor"></p>
+<p align="center"><img src="https://github.com/elektrofuzzis/ftExtender/wiki/img/VL53L0X.png" width="200" alt="VL53L0X LIDAR-Distanzsensor"></p>
 
 Dieser Sensor ist eine interessante Alternative zu dem fischertechnik Ultraschallsensor. Statt Schall wird hier mit einem Laserlicht die Entfernung gemessen.
 
