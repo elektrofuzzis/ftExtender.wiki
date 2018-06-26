@@ -1,5 +1,3 @@
-<p align="center"><img src="https://github.com/elektrofuzzis/ftExtender/wiki/img/fischertechnik_kombisensor.png" alt="fischertechnik Kombisensor oder TXT Smart Home Sensor" width="500"></p>
-
 Diese Sensoren kommen mit dem für den TXT gebräuchlichen  10 poligen Kabel. Weiterhin verfügen diese Sensoren über 2 Wannenstecker. Das I²C-Bussignal ist über die beiden Stecker 1:1 geschleift, so dass es für den Anschluss mehrere Möglichkeiten gibt:
 
 ## TXT
