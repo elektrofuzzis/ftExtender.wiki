@@ -1,4 +1,4 @@
-# TX- und TXT Controller
+## TX- und TXT Controller
 Der TX-Controller wird immer über ein 1:1 gecrimptes Flachbandkabel am 6-poligen
 Stecker angeschlossen. Der TXT-Controller wird immer über ein 1:1 gecrimptes
 Flachbandkabel am 10-poligen Stecker angeschlossen.
@@ -9,14 +9,14 @@ Mit der CFW-Firmware kann der TXT-Controller als Slave-Device programmiert
 werden. In diesem Fall lassen sich mehrere fischertechnik Controller
 zusammenschalten.
 
-# ftDuino Grundschaltung
+## ftDuino Grundschaltung
 Der ftDuino wird wie der TX in der Regel am 6-poligen Stecker über ein 1:1
 gecrimptes Flachbandkabel angeschlossen.
 Im Gegensatz zu den original fischertechnik Controllern kann der ftDuino sowohl als
 Master- als auch als Slave-Device programmiert werden. Im Slave-Modus können
 mehrere ftDuinos am ft-Extender angeschlossen werden.
 
-# ftDuino als Erweiterungsboard am TX(T)
+## ftDuino als Erweiterungsboard am TX(T)
 Über den ft-Extender lassen sich ftDuinos als Erweiterungsboards an den TX und
 TXT-Controller anschließen. Dabei wird der oder die ftDuinos als I²C-Slave-Device
 programmiert und vom original fischertechnik Controller unter ROBOPro gesteuert.
@@ -38,7 +38,7 @@ Der RoboPro Treiber [ftDuinoTX-T-](https://github.com/elektrofuzzis/ftDuinoTX-T-
 
 <table>
 <tr>
-<td>Dabei werden die ersten 6 Pins von 14-poligen Stecker mit den ersten 6 Pins des 10-poligen Steckers verbunden. Die Pins 7-10 des 10-poligen Steckers dürfen nicht verbunden werden!</td>
+<td>Anwendungsbeispiele: TX, TXT und ftDuino</td>
 <td><a href="https://github.com/elektrofuzzis/ftExtender/wiki/Anwendungsbeispiele:-OLED-Display">>>> weiter zum OLED-Display</a></td>
 </tr>
 </table>
