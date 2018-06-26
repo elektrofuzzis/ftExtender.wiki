@@ -9,4 +9,4 @@
 * On Board setzen Levelshifter die I²C-Bussignale von 3,3V auf 5V um.
 
 # Gehäuse:
-Für den ftExtender ist ein fischertechnik kompatibles Gehäuse im 3D-Druck in Vorbereitung.
+Für den ftExtender ist ein fischertechnik kompatibles Gehäuse im 3D-Druck verfügbar.
